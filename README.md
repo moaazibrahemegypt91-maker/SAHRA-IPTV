@@ -4,7 +4,7 @@
 
 <a id="english"></a>
 
-Sahra is an IPTV player with a liquid glass interface in Arabic and English, for Samsung TV, LG TV, Android, Windows and macOS.
+Sahra is an IPTV player with a liquid glass interface in Arabic and English, for Samsung TV, LG TV and Android.
 
 > Sahra is only a player. It does not include or provide any channels, movies, series or subscriptions. Use it with accounts and content you have the right to access.
 
